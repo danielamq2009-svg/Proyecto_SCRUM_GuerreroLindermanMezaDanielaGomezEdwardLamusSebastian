@@ -1,5 +1,3 @@
-print ("Menu en desarrollo")
-
 def mostrar_menu():  
     print("\n========== MotoRápido ==========")  
     print("1. Registrar cliente")  
