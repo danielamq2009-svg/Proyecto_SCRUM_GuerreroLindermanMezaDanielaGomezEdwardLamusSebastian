@@ -1,0 +1,27 @@
+{
+    "clientes": [
+        {
+            "nombre": "Carlos Perez",
+            "cedula": "1234567890",
+            "celular": "3001234567"
+        }
+    ],
+    "motos": [
+        {
+            "placa": "ABC12F",
+            "marca": "Yamaha",
+            "modelo": "Fz",
+            "kilometraje": 15000,
+            "cedula_cliente": "1234567890"
+        }
+    ],
+    "ordenes": [
+        {
+            "id": 1,
+            "placa": "ABC12F",
+            "motivo": "Ruido al frenar",
+            "estado": "Recibida",
+            "fecha_ingreso": "14/12/2026"
+        }
+    ]
+}
