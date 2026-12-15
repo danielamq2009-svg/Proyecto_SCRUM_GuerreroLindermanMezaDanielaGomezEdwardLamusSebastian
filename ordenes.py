@@ -80,7 +80,7 @@ def crear_orden(datos):
     print(f"Placa: {placa}") 
     print("Estado: Recibida") 
 
-    
+
 
 def validar_fecha(fecha):  
 
@@ -113,3 +113,29 @@ def validar_fecha(fecha):
         return False  
 
     return True
+
+def consultar_estado(datos):  
+
+    print("\n===== CONSULTA DE ESTADO =====")  
+
+    placa = pedir_placa()  
+
+    if placa is None:  
+        return
+
+    ultima_orden = None 
+
+    for orden in datos["ordenes"]:  
+
+        if orden["placa"] == placa:  
+
+            if ultima_orden is None or orden["id"] > ultima_orden["id"]:  
+                ultima_orden = orden  
+
+    if ultima_orden is None:  
+        print("No existen órdenes para esta motocicleta.")  
+        return  
+
+    print(f"Número de orden: {ultima_orden['id']}") 
+    print(f"Placa: {ultima_orden['placa']}") 
+    print(f"Estado: {ultima_orden['estado']}")  
