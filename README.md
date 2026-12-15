@@ -1,9 +1,8 @@
 # MotoRapido
-# MotoRápido
 
 Sistema de gestión local para un taller de motocicletas, desarrollado como proyecto colaborativo utilizando la metodología Scrum.
 
-## 👥 Equipo y roles
+## Equipo y roles
 
 | Integrante | Rol | Responsabilidad |
 |---|---|---|
@@ -12,14 +11,14 @@ Sistema de gestión local para un taller de motocicletas, desarrollado como proy
 | Edward Gomez | Developer 1 | Desarrollar el almacenamiento local en JSON y las funcionalidades de registro de clientes y motos. |
 | Sebastian Lamus | Developer 2 | Desarrollar el menú de consola, las órdenes de servicio y la consulta de estados. |
 
-## 📋 Gestión del proyecto
+## Gestión del proyecto
 
 - **Repositorio GitHub:** https://github.com/danielamq2009-svg/Proyecto_SCRUM_GuerreroLindermanMezaDanielaGomezEdwardLamusSebastian.git
 
 - **Tablero Trello:** https://trello.com/invite/b/6b20aa04f859afad60d19e41/ATTI74a00c3ffc6f8536dce92173390f891109B86D1B/motorapido
 
 
-## 🎯 Sprint Planning – Sprint 1
+## Sprint Planning – Sprint 1
 
 ### Objetivo del Sprint
 
