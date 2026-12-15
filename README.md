@@ -44,6 +44,8 @@ Laura podrá registrar al cliente y su moto, abrir una orden y consultar su esta
 | T04 | Sebastian Lamus | Abrir la orden para HU03. |
 | T05 | Sebastian Lamus | Consultar por placa para HU04. |
 | T06 | Sebastian Lamus | Integrar el menú con las cuatro historias. |
+| T07 | Linderman Guerrero | Preparar pruebas para cada criterio de aceptación. |
+| T08 | Daniela Meza | Documentar planning, tareas y Daily 1. |
 
 ### Acuerdos del equipo
 
