@@ -79,3 +79,37 @@ def crear_orden(datos):
     print(f"Número de orden: {nuevo_id}")  
     print(f"Placa: {placa}") 
     print("Estado: Recibida") 
+
+    
+
+def validar_fecha(fecha):  
+
+    partes = fecha.split("/") 
+
+    if len(partes) != 3:  
+        return False  
+
+    dia, mes, anio = partes  
+
+    if len(dia) != 2 or len(mes) != 2 or len(anio) != 4: 
+        return False  
+    
+    if not dia.isdecimal() or not mes.isdecimal() or not anio.isdecimal():  
+        return False  
+
+    dia = int(dia)  
+    mes = int(mes) 
+    anio = int(anio) 
+
+    if mes < 1 or mes > 12 or anio < 1: 
+        return False 
+
+    dias_mes = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]  
+
+    if anio % 400 == 0 or (anio % 4 == 0 and anio % 100 != 0): 
+        dias_mes[1] = 29 
+
+    if dia < 1 or dia > dias_mes[mes - 1]: 
+        return False  
+
+    return True
