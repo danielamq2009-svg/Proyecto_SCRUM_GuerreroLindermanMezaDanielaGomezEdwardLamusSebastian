@@ -196,3 +196,148 @@ Se identificaron inconvenientes técnicos relacionados con la configuración del
 **Captura del Daily Standup #1:**
 
 ![Daily Standup 1](evidencias/05_daily_01.png)
+
+## Daily Standup #2
+
+**Fecha:** 15 de diciembre de 2026  
+**Proyecto:** MotoRápido  
+**Sprint:** Sprint 1
+
+---
+
+### 1. Daniela Meza – Scrum Master
+
+**¿Qué hice hoy?**
+
+- Realicé seguimiento a los avances y actividades de los integrantes del equipo durante el Sprint 1.
+- Recopilé la información de los Daily Standup de cada integrante para documentar el progreso de la jornada.
+- Actualicé el README del proyecto, incorporando los reportes del segundo Daily Scrum.
+- Agregué nuevas evidencias gráficas a la carpeta `evidencias` del repositorio.
+- Actualicé la documentación y organicé las capturas del tablero Kanban y del seguimiento del Sprint.
+- Apoyé la revisión de los cambios realizados por los integrantes y el proceso de integración de las ramas en `main`.
+- Gestioné las actualizaciones del README mediante Git, utilizando Conventional Commits.
+
+**¿Qué voy a hacer mañana?**
+
+- Facilitar la Sprint Review y coordinar la presentación del incremento desarrollado durante el Sprint 1.
+- Facilitar la Sprint Retrospective y documentar las oportunidades de mejora identificadas por el equipo.
+- Verificar que el tablero Trello refleje el estado final de las historias de usuario.
+- Actualizar la documentación del proyecto con los resultados de la revisión y retrospectiva.
+- Apoyar la planificación y organización de las actividades correspondientes al Sprint 2.
+- Coordinar la preparación y grabación de la sustentación del proyecto.
+- Verificar que el repositorio contenga el código, la documentación y las evidencias necesarias para la entrega final.
+
+**¿Qué impedimentos tuve?**
+
+- Presenté dificultades durante la sincronización de los cambios entre mi rama local y el repositorio remoto de GitHub, por lo que tuve que revisar el proceso de integración y publicación de los cambios.
+- Identifiqué archivos temporales de macOS (`.DS_Store`) que aparecían como archivos sin seguimiento en Git y gestioné su eliminación para evitar que fueran incluidos en los commits.
+
+---
+
+### 2. Linderman Guerrero – Product Owner
+
+**¿Qué hice hoy?**
+
+- Ejecuté las 29 pruebas de aceptación del Sprint 1.
+- Identifiqué y reporté dos incidencias relacionadas con la generación automática de la fecha de ingreso y la consulta de placas inexistentes.
+- Verifiqué las correcciones realizadas por el equipo y documenté la segunda validación, obteniendo un 100 % de aprobación.
+- Acepté las cuatro historias de usuario y actualicé el tablero de Trello.
+- Integré la documentación y las evidencias de las pruebas en la rama `main`.
+
+**¿Qué haré mañana?**
+
+- Participaré en la Sprint Review y presentaré los resultados de aceptación del incremento.
+- Participaré en la Sprint Retrospective.
+- Revisaré y priorizaré el Product Backlog para el siguiente Sprint.
+- Participaré en la grabación de la sustentación y revisión de la entrega final.
+
+**¿Qué impedimentos tuve?**
+
+Tuve una confusión al momento de integrar mi rama con `main`, ya que los cambios permanecían en mi repositorio local y no se reflejaban en GitHub. Identifiqué que debía realizar correctamente el merge y posteriormente ejecutar el push. Logré solucionarlo y actualmente no tengo impedimentos pendientes.
+
+---
+
+### 3. Edward Gomez – Developer 1
+
+**¿Qué hice hoy?**
+
+- Mejoré el manejo de errores y la seguridad del almacenamiento de información en archivos JSON.
+- Implementé mensajes específicos para las validaciones de campos obligatorios en el registro de clientes y motocicletas.
+- Sincronicé mi rama de trabajo con los avances realizados por mis compañeros.
+- Ejecuté los 14 casos de prueba correspondientes a las historias HU01 y HU02, obteniendo resultados satisfactorios en todos ellos.
+- Verifiqué la persistencia de los datos después de cerrar y reiniciar el programa, así como su funcionamiento sin conexión a internet.
+- Registré los resultados de las validaciones mediante capturas de pantalla y publiqué las evidencias en el repositorio de GitHub.
+- Realicé los Conventional Commits correspondientes a las mejoras implementadas.
+- Integré correctamente mi rama `feature/clientes-motos` en la rama principal `main`, conservando el historial de commits y los avances de mis compañeros.
+
+**¿Qué haré mañana?**
+
+- Verificar el funcionamiento completo del programa integrado.
+- Participar en la Sprint Review, demostrando el funcionamiento del registro de clientes, motocicletas, validaciones y persistencia de datos.
+- Participar en la retrospectiva del Sprint 1, aportando propuestas de mejora para el trabajo en equipo.
+- Colaborar en el refinamiento del Product Backlog y en la planificación del Sprint 2.
+- Preparar y grabar mi participación en el video de sustentación.
+- Apoyar la revisión final del repositorio, la documentación y las evidencias, asegurando el cumplimiento de los requisitos del proyecto.
+
+**¿Qué impedimentos tuve?**
+
+- Presenté dificultades para realizar el `git push` y sincronizar mis avances con GitHub debido a una caída masiva del servicio de internet de Movistar. Una vez restablecida la conexión, pude publicar mis cambios correctamente.
+- Se generaron modificaciones en archivos temporales de Python (`__pycache__`), las cuales fueron gestionadas sin afectar el código fuente ni el historial del repositorio.
+
+Actualmente no tengo impedimentos activos. Las tareas de desarrollo asignadas para el Sprint 1 fueron completadas, las 14 pruebas correspondientes a mis funcionalidades fueron aprobadas y mis cambios se encuentran correctamente integrados en la rama principal `main`.
+
+---
+
+### 4. Sebastian Lamus – Developer 2
+
+**¿Qué hice hoy?**
+
+- Actualicé mi repositorio local e integré los avances del equipo.
+- Configuré el archivo `.gitignore` y retiré los archivos temporales del seguimiento de Git.
+- Corregí CP19, implementando la generación automática de la fecha de ingreso.
+- Corregí CP24, diferenciando motocicletas inexistentes y motocicletas registradas sin órdenes.
+- Realicé el merge y push de las correcciones hacia la rama `main`.
+- Ejecuté satisfactoriamente las 12 pruebas individuales, incluyendo la persistencia de datos y el funcionamiento sin conexión a internet.
+
+**¿Qué voy a hacer mañana?**
+
+- Atender posibles errores reportados durante las pruebas de aceptación.
+- Participar en la Sprint Review y la retrospectiva.
+- Preparar la demostración de las historias HU03 y HU04.
+- Participar en la grabación de la sustentación.
+
+**Impedimentos**
+
+Sin bloqueos técnicos. Quedo pendiente de los resultados de las pruebas de aceptación del Product Owner.
+
+**Evidencias**
+
+- Commit de integración `661a2f1`.
+- Código actualizado en GitHub.
+- Capturas de las pruebas individuales realizadas en la terminal.
+
+---
+
+### 5. Observaciones generales
+
+Durante la segunda jornada se completaron las actividades de desarrollo correspondientes a las cuatro historias de usuario seleccionadas para el Sprint 1: HU01, HU02, HU03 y HU04.
+
+El equipo realizó las respectivas pruebas individuales, verificando las funcionalidades implementadas, las validaciones de datos, la persistencia de la información mediante archivos JSON y el funcionamiento del sistema sin conexión a internet.
+
+El Product Owner ejecutó los 29 casos de prueba de aceptación, identificando dos incidencias relacionadas con la generación automática de la fecha de ingreso y la consulta de placas inexistentes. Después de implementar las correcciones, se realizó una segunda validación en la que se obtuvo un 100 % de aprobación y se aceptaron las cuatro historias de usuario.
+
+Asimismo, se avanzó en la integración de los desarrollos en la rama principal `main`, la actualización de la documentación y la organización de las evidencias en el repositorio de GitHub.
+
+Con estos resultados, el equipo finalizó las actividades previstas para el Sprint 1 y se prepara para realizar la Sprint Review y la Sprint Retrospective.
+
+### 6. Evidencias
+
+**Captura del tablero Kanban**
+
+![Tablero Kanban 3](evidencias/tablero_kanban_3.png)
+
+**Captura del Daily #2:**
+
+![Daily Standup 2](evidencias/05_daily_02.png)
+
+---
