@@ -57,8 +57,16 @@ def registrar_moto(datos):
     modelo = input("Modelo: ").strip()
     kilometraje = input("Kilometraje: ").strip()
 
-    if not marca or not modelo:
-        print("Error: todos los campos son obligatorios.")
+    if not marca:
+        print("Error: la marca es obligatoria.")
+        return
+
+    if not modelo:
+        print("Error: el modelo es obligatorio.")
+        return
+
+    if not kilometraje:
+        print("Error: el kilometraje es obligatorio.")
         return
 
     if not kilometraje.isdecimal():

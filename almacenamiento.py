@@ -6,20 +6,27 @@ ARCHIVO = "datos.json"
 
 def cargar_datos():
 
-    if not os.path.exists(ARCHIVO):
+    try:
+        with open(ARCHIVO, "r", encoding="utf-8") as archivo:
+            return json.load(archivo)
+
+    except FileNotFoundError:
         return {
             "clientes": [],
             "motos": [],
             "ordenes": []
         }
 
-    with open(ARCHIVO, "r", encoding="utf-8") as archivo:
-        datos = json.load(archivo)
-
-    return datos
+    except (json.JSONDecodeError, OSError, UnicodeError) as error:
+        print(f"Error al cargar los datos: {error}")
+        raise SystemExit(1)
 
 
 def guardar_datos(datos):
 
-    with open(ARCHIVO, "w", encoding="utf-8") as archivo:
+    temporal = ARCHIVO + ".tmp"
+
+    with open(temporal, "w", encoding="utf-8") as archivo:
         json.dump(datos, archivo, indent=4, ensure_ascii=False)
+
+    os.replace(temporal, ARCHIVO)
