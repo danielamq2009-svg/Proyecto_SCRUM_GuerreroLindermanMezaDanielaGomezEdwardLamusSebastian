@@ -17,6 +17,11 @@ Sistema de gestión local para un taller de motocicletas, desarrollado como proy
 
 - **Tablero Trello:** https://trello.com/invite/b/6b20aa04f859afad60d19e41/ATTI74a00c3ffc6f8536dce92173390f891109B86D1B/motorapido
 
+## Visión y Product Backlog
+
+MotoRápido digitaliza el registro que Don Hernán llevaba en un cuaderno. El sistema reúne la información de clientes, motocicletas y órdenes de servicio para que el taller pueda consultar el estado de una moto por placa. Funciona sin internet y conserva los datos localmente en JSON.
+
+[Consultar la visión, las épicas, las historias de usuario y sus criterios de aceptación](producto.md)
 
 ## Sprint Planning – Sprint 1
 
@@ -344,7 +349,7 @@ Con estos resultados, el equipo finalizó las actividades previstas para el Spri
 
 ## Daily Standup #3
 
-**Fecha:** 16 de diciembre de 2026  
+**Fecha:** miércoles 16 de diciembre de 2026  
 **Proyecto:** MotoRápido  
 **Sprint:** Sprint 1
 
@@ -429,18 +434,112 @@ Con estos resultados, el equipo finalizó las actividades previstas para el Spri
 
 ### 4. Edward Gomez – Developer 1
 
-*Pendiente*
+**¿Qué hice desde el último Daily?**
+
+- Finalicé la integración de mis funcionalidades de almacenamiento JSON, registro de clientes y motocicletas en la rama principal `main`.
+- Organicé las evidencias de mis pruebas y actividades en la subcarpeta `evidencias/evidencias_edward/`.
+- Publiqué la reorganización de los archivos mediante Conventional Commits.
+- Verifiqué que mis 14 casos de prueba fueron aprobados por el Product Owner.
+- Comprobé que los resultados finales del equipo registran 29 de 29 pruebas de aceptación aprobadas.
+- Finalicé las responsabilidades de desarrollo asignadas para el Sprint 1.
+
+**¿Qué haré hoy?**
+
+- Participar en la Sprint Review, demostrando las funcionalidades de registro de clientes, motocicletas, validaciones y persistencia de datos.
+- Participar en la retrospectiva, aportando recomendaciones para mejorar la comunicación, la organización y el trabajo colaborativo con Git.
+- Apoyar el refinamiento del Product Backlog y la planificación del Sprint 2.
+- Preparar y grabar mi participación en el video de sustentación.
+- Colaborar en la revisión final del repositorio, la documentación y las evidencias, verificando el cumplimiento de los requisitos de entrega.
+
+**¿Qué impedimentos tuve?**
+
+- Durante la reorganización de mis evidencias, Git rechazó inicialmente el `push` porque la rama principal contenía nuevos cambios publicados por mis compañeros. Solucioné el inconveniente sincronizando los cambios sin perder mis commits ni afectar el trabajo del equipo.
+
+Actualmente no tengo impedimentos activos. Mis responsabilidades de desarrollo están finalizadas y mis funcionalidades fueron aceptadas por el Product Owner. Queda pendiente mi participación en las actividades de cierre, sustentación y entrega final del proyecto.
 
 ---
 
 ### 5. Observaciones generales
 
-*Pendiente*
+Durante la tercera jornada se completó la integración del código, las pruebas y las evidencias en la rama `main`, alcanzando la aprobación de los 29 casos de prueba de aceptación por parte del Product Owner. Se identificaron pequeños inconvenientes de sincronización al publicar cambios simultáneamente en `main` y archivos temporales `.DS_Store`, los cuales fueron resueltos y motivaron los acuerdos de coordinación para el siguiente Sprint. El equipo queda listo para realizar la Sprint Review, la retrospectiva, el refinamiento del Sprint 2 y la grabación de la sustentación.
 
----
+### 6. Resumen del Daily Standup #3
 
-### 6. Evidencias
+| Integrante | Avance desde el último Daily | Siguiente paso |
+|---|---|---|
+| Daniela Meza — Scrum Master | Documenté el Sprint Planning, los dos primeros Dailies y sus evidencias en el README. | Facilitar el cierre del Sprint 1 y consolidar la documentación de la entrega. |
+| Linderman Guerrero — Product Owner | Incorporé HU13, actualicé las prioridades en Trello y documenté la propuesta del Sprint 2. Subí las cinco capturas del tablero e integré los cambios en `main`. | Presentar en la Sprint Review las cuatro historias aceptadas y las 29 pruebas aprobadas. Confirmar con el equipo el alcance del Sprint 2. |
+| Edward Gomez — Developer | Integré el registro de clientes y motos, las validaciones de placa y el almacenamiento local en JSON. | Demostrar HU01 y HU02 con un registro válido, un caso de error y la persistencia de los datos. |
+| Sebastian Lamus — Developer | Integré el menú, la creación de órdenes y la consulta por placa. Corregí la fecha de ingreso y el mensaje para las placas no registradas. | Demostrar HU03 y HU04 y mostrar las correcciones de CP19 y CP24. |
+
+**Impedimentos:** Daniela y Edward reportaron rechazos iniciales al hacer `push` en `main` por cambios simultáneos del equipo y limpieza de archivos `.DS_Store` (ya resueltos). Actualmente no se reportan impedimentos activos.
+
+### 7. Evidencias
 
 **Captura del Daily Standup #3:**
 
-![Daily Standup 3](evidencias/05_daily_03.png)
+![Evidencia del Daily Standup 3](evidencias/05_daily_03.png)
+
+## Sprint Review – Sprint 1
+
+El incremento permite registrar un cliente y su motocicleta, abrir una orden de servicio y consultar por placa el estado de la orden más reciente. La información se conserva localmente en JSON y el programa funciona sin conexión a internet.
+
+| Historia | Decisión del Product Owner | Motivo |
+|---|---|---|
+| HU01 – Registrar clientes | Aceptada | Valida los datos obligatorios y conserva el registro del cliente en JSON. |
+| HU02 – Registrar motocicletas | Aceptada | Asocia la moto con un cliente registrado, valida el formato de la placa y evita duplicados. |
+| HU03 – Crear órdenes de servicio | Aceptada | Vincula la orden con la motocicleta, genera su identificador y la fecha de ingreso, y establece el estado inicial como «Recibida». |
+| HU04 – Consultar estado por placa | Aceptada | Muestra el estado de la orden más reciente y distingue entre una placa no registrada y una moto registrada sin órdenes. |
+
+En la primera validación, **27 de 29 casos** fueron satisfactorios. En **CP19**, el programa pedía la fecha de ingreso manualmente. En **CP24**, la consulta de una placa no registrada devolvía el mensaje de una motocicleta sin órdenes. Tras corregir ambas incidencias, se volvieron a ejecutar las pruebas. **Los 29 casos fueron satisfactorios y el Product Owner aceptó las cuatro historias.**
+
+[Consultar los casos y resultados de aceptación](pruebas.md)
+
+## Retrospectiva – Sprint 1
+
+| Aspecto | Propuesta del equipo |
+|---|---|
+| Continuar | Documentar los errores con el resultado esperado, el resultado obtenido y la evidencia. Esto facilitó la corrección y la segunda validación de CP19 y CP24. |
+| Comenzar | Avisar en el grupo antes de integrar cambios en `main` y actualizar la rama local antes de publicar. |
+| Dejar de hacer | Publicar cambios simultáneamente en `main` sin avisar al equipo. Durante el Sprint se rechazó un `push` porque la rama remota ya tenía cambios que faltaban en la copia local. |
+
+**Acción de mejora propuesta:** desde el primer día del siguiente Sprint, Daniela coordinará los turnos de integración. Cada integrante avisará en el grupo antes de publicar en `main` y confirmará cuando termine.
+
+| Métrica | Resultado |
+|---|---:|
+| Historias terminadas y aceptadas | 4 de 4 |
+| Velocidad | 10 puntos completados |
+| Tasa de terminado | 100 % (10 de 10 puntos comprometidos) |
+
+## Refinamiento y planificación del Sprint 2
+
+Al finalizar el Sprint 1, Don Hernán pidió consultar el celular del cliente cuando la motocicleta quede en estado «Lista», para llamarlo y avisarle que puede recogerla. Incorporamos esa solicitud como **HU13**, con prioridad alta, en la épica de órdenes de servicio.
+
+Subimos la prioridad de **HU05** y **HU06** para que el taller pueda asignar un mecánico y este pueda actualizar el estado de su orden. **HU12** mantiene su prioridad alta porque define qué acciones puede realizar cada rol. Estimamos **HU13 en un punto** porque el número ya se guarda en el registro del cliente y se puede recuperar a través de la motocicleta asociada a la orden.
+
+**Objetivo propuesto del Sprint 2:** permitir que los mecánicos actualicen sus órdenes asignadas y que Don Hernán consulte el celular del cliente cuando la motocicleta esté lista.
+
+| Historia propuesta | Puntos |
+|---|---:|
+| HU12 – Controlar permisos de acceso | 5 |
+| HU05 – Asignar mecánico | 2 |
+| HU06 – Actualizar estado de órdenes | 3 |
+| HU13 – Visualizar celular del cliente cuando la motocicleta esté lista | 1 |
+| **Total propuesto** | **11** |
+
+Las historias HU07 a HU11 siguen en el Product Backlog para futuros sprints. El alcance del Sprint 2 corresponde a la planificación.
+
+[Consultar el Product Backlog refinado y los criterios de HU13](producto.md)
+
+## Evidencias del cierre y del refinamiento
+
+### Tablero al cierre del Sprint 1
+
+![Tablero final antes del refinamiento, primera vista](evidencias/tableroKanban4_antesrefinar1.jpeg)
+![Tablero final antes del refinamiento, segunda vista](evidencias/tableroKanban4_antesrefinar2.jpeg)
+
+### Tablero refinado y planificación del Sprint 2
+
+![Product Backlog después del refinamiento](evidencias/tableroKanban5_refinado.jpeg)
+![Tarjeta HU13 y criterios de aceptación](evidencias/hu13.jpeg)
+![Historias propuestas para el Sprint 2](evidencias/sprint2.jpeg)
