@@ -9,8 +9,16 @@ def registrar_cliente(datos):
     cedula = input("Cédula: ").strip()
     celular = input("Celular: ").strip()
 
-    if not nombre or not cedula or not celular:
-        print("Error: todos los campos son obligatorios.")
+    if not nombre:
+        print("Error: el nombre es obligatorio.")
+        return
+
+    if not cedula:
+        print("Error: la cédula es obligatoria.")
+        return
+
+    if not celular:
+        print("Error: el celular es obligatorio.")
         return
 
     if not cedula.isdigit():
