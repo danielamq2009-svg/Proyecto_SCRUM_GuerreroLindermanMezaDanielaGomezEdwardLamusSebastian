@@ -487,3 +487,187 @@ Como Don Hernán, quiero restringir el acceso a las funcionalidades del sistema 
 - La funcionalidad debe operar sin conexión a internet.
 
 ---
+
+
+## Refinamiento del Product Backlog
+
+### Solicitud de cambio del cliente
+
+**Cliente:** Don Hernán  
+**Responsable:** Linderman Guerrero - Product Owner  
+**Prioridad:** Alta
+
+Al finalizar el Sprint 1, el cliente presenta la siguiente
+solicitud de cambio:
+
+> "Muchachos, se me olvidaba: cuando una moto quede lista,
+> quiero ver el número de celular del cliente en pantalla
+> para llamarlo de una vez."
+
+### Análisis de la solicitud
+
+La nueva necesidad permite facilitar la comunicación entre
+el taller y sus clientes cuando una motocicleta se encuentra
+lista para ser recogida.
+
+Debido a que el sistema ya almacena el número de celular
+del cliente y permite asociarlo con sus motocicletas,
+se propone reutilizar esta información para atender
+la solicitud.
+
+La nueva funcionalidad se incorpora al Product Backlog
+mediante una historia de usuario adicional, conservando
+el alcance establecido para el Sprint 1.
+
+### HU13 - Visualizar celular del cliente cuando la motocicleta esté lista
+
+**Épica:** EP02 - Gestión de órdenes de servicio  
+**Prioridad propuesta:** Alta  
+**Estimación propuesta:** 1 punto  
+**Sprint previsto:** 2
+
+#### Historia de usuario
+
+Como Don Hernán, quiero visualizar el número de celular
+del cliente cuando su motocicleta esté lista para
+comunicarme con él e informarle que puede recogerla.
+
+#### Criterios de aceptación
+
+- Identificar las órdenes de servicio en estado Lista.
+- Obtener el cliente asociado a la motocicleta.
+- Mostrar el número de celular del cliente correspondiente.
+- Presentar la información de manera clara y comprensible.
+- Evitar mostrar información de otro cliente.
+- Informar cuando el número de celular no esté disponible.
+- Funcionar sin conexión a internet.
+- Conservar la información después de reiniciar el programa.
+
+#### Dependencias
+
+- HU01 - Registrar clientes.
+- HU02 - Registrar motocicletas.
+- HU03 - Crear órdenes de servicio.
+- HU06 - Actualizar estado de la motocicleta.
+
+#### Justificación de la prioridad
+
+Se propone una prioridad alta debido a que esta
+funcionalidad permite atender una necesidad expresa
+del cliente y facilita la comunicación durante
+el proceso de entrega de las motocicletas.
+
+#### Justificación de la estimación
+
+Se propone una estimación de 1 punto de historia debido
+a que la información del cliente ya se encuentra
+almacenada y puede reutilizarse, reduciendo el esfuerzo
+necesario para implementar la funcionalidad.
+
+## Repriorización del Product Backlog
+
+La incorporación de la HU13 requiere revisar el orden
+de las historias pendientes, considerando el valor
+aportado al cliente y las dependencias funcionales.
+
+Se propone modificar las siguientes prioridades:
+
+| Historia | Prioridad inicial | Nueva prioridad | Justificación |
+|---|---|---|---|
+| HU05 | Media | Alta | Permite asignar las órdenes a los mecánicos responsables. |
+| HU06 | Media | Alta | Permite actualizar el estado de las motocicletas y determinar cuándo están listas. |
+| HU13 | Nueva solicitud | Alta | Facilita la comunicación con el cliente cuando su motocicleta está lista. |
+
+Las demás historias conservan su prioridad inicial.
+
+### Product Backlog actualizado
+
+| Orden | ID | Historia de usuario | Épica | Prioridad | Puntos | Sprint previsto |
+|---|---|---|---|---|---|---|
+| 1 | HU01 | Registrar clientes | EP01 | Alta | 2 | 1 |
+| 2 | HU02 | Registrar motocicletas | EP01 | Alta | 3 | 1 |
+| 3 | HU03 | Crear órdenes de servicio | EP02 | Alta | 3 | 1 |
+| 4 | HU04 | Consultar estado por placa | EP02 | Alta | 2 | 1 |
+| 5 | HU12 | Gestionar permisos por rol | EP05 | Alta | 5 | 2 |
+| 6 | HU05 | Asignar mecánico | EP02 | Alta | 2 | 2 |
+| 7 | HU06 | Actualizar estado de la motocicleta | EP02 | Alta | 3 | 2 |
+| 8 | HU13 | Visualizar celular del cliente | EP02 | Alta | 1 | 2 |
+| 9 | HU07 | Registrar repuestos y mano de obra | EP03 | Media | 3 | Futuro |
+| 10 | HU08 | Calcular el valor total de la orden | EP03 | Media | 2 | Futuro |
+| 11 | HU09 | Consultar historial por placa | EP04 | Media | 3 | Futuro |
+| 12 | HU10 | Generar reportes diarios | EP04 | Media | 3 | Futuro |
+| 13 | HU11 | Identificar motocicletas con retrasos | EP04 | Media | 2 | Futuro |
+
+### Comparación del Product Backlog
+
+| Indicador | Inicial | Actualizado |
+|---|---|---|
+| Épicas | 5 | 5 |
+| Historias de usuario | 12 | 13 |
+| Puntos de historia totales | 33 | 34 |
+| Historias completadas | 0 | 4 |
+| Historias pendientes | 12 | 9 |
+| Puntos pendientes | 33 | 24 |
+
+## Planificación propuesta del Sprint 2
+
+### Objetivo del Sprint
+
+Permitir la asignación de mecánicos, controlar los permisos
+de los usuarios según sus responsabilidades, actualizar
+el estado de las motocicletas y facilitar la comunicación
+con los clientes cuando sus motocicletas estén listas
+para ser recogidas.
+
+### Historias de usuario seleccionadas
+
+| ID | Historia de usuario | Prioridad | Puntos |
+|---|---|---|---|
+| HU12 | Gestionar permisos por rol | Alta | 5 |
+| HU05 | Asignar mecánico | Alta | 2 |
+| HU06 | Actualizar estado de la motocicleta | Alta | 3 |
+| HU13 | Visualizar celular del cliente | Alta | 1 |
+| Total | 4 historias de usuario | | 11 |
+
+### Justificación de la selección
+
+- HU12 permite establecer los permisos correspondientes
+  a las responsabilidades de cada usuario.
+
+- HU05 permite identificar al mecánico responsable
+  de cada orden de servicio.
+
+- HU06 permite realizar seguimiento al avance de las
+  motocicletas durante el proceso de reparación.
+
+- HU13 permite atender la nueva solicitud del cliente,
+  aprovechando la información registrada anteriormente.
+
+### Capacidad del equipo
+
+Se toma como referencia la velocidad del Sprint 1,
+correspondiente a 10 puntos de historia.
+
+Para el Sprint 2 se propone una planificación de 11 puntos,
+considerando la reutilización de funcionalidades existentes
+y las dependencias entre las historias seleccionadas.
+
+La capacidad y las estimaciones deberán ser confirmadas
+por el equipo de desarrollo durante la planificación.
+
+### Distribución propuesta de los Sprints
+
+| Sprint | Historias | Cantidad | Puntos |
+|---|---|---|---|
+| Sprint 1 | HU01, HU02, HU03, HU04 | 4 | 10 |
+| Sprint 2 | HU12, HU05, HU06, HU13 | 4 | 11 |
+| Sprints futuros | HU07, HU08, HU09, HU10, HU11 | 5 | 13 |
+| Total | | 13 | 34 |
+
+### Alcance del Sprint 2
+
+El Sprint 2 queda planteado únicamente para su planificación,
+de acuerdo con el alcance académico del proyecto.
+
+Las historias correspondientes a esta etapa no serán
+implementadas durante la presente entrega.
