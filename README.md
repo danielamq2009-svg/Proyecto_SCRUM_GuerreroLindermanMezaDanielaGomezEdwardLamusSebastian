@@ -17,6 +17,8 @@ Sistema de gestión local para un taller de motocicletas, desarrollado como proy
 
 - **Tablero Trello:** https://trello.com/invite/b/6b20aa04f859afad60d19e41/ATTI74a00c3ffc6f8536dce92173390f891109B86D1B/motorapido
 
+- [Video de sustentación en YouTube](https://youtu.be/4Mrwy1Z-uMo)
+
 ## Visión y Product Backlog
 
 MotoRápido digitaliza el registro que Don Hernán llevaba en un cuaderno. El sistema reúne la información de clientes, motocicletas y órdenes de servicio para que el taller pueda consultar el estado de una moto por placa. Funciona sin internet y conserva los datos localmente en JSON.
@@ -543,3 +545,80 @@ Las historias HU07 a HU11 siguen en el Product Backlog para futuros sprints. El 
 ![Product Backlog después del refinamiento](evidencias/Evidencias_Daniela/tableroKanban5_refinado.jpeg)
 ![Tarjeta HU13 y criterios de aceptación](evidencias/Evidencias_Daniela/hu13.jpeg)
 ![Historias propuestas para el Sprint 2](evidencias/Evidencias_Daniela/sprint2.jpeg)
+
+
+## Transcripción del video
+
+**Daniela Meza**
+
+(0:14) Hola, profe Kevin, hoy vamos a mostrar nuestro proyecto de Scrum que se llama MotoRápido. (0:19) Yo soy Daniela, fui la encargada del rol de Scrum Master, hice las reuniones, hice el seguimiento al tablero y ayudé a resolver los impedimentos.
+
+**Linderman Guerrero**
+
+(0:27) Mi nombre es Linderman Guerrero, yo fui el Product Owner, fui la conexión entre el señor Hernan, dueño del taller y nosotros como equipo.
+(0:34) Lo que hice fue entrevistarlo, escucharlo, entender sus necesidades y transformarle en historia de usuario para verificar que se cumplían todos los requisitos.
+
+**Edward Gómez**
+
+(0:42) Profe, mi nombre es Edward Gómez, en este proyecto me tocó el rol de developer uno. (0:47) Yo me encargué de desarrollar el almacenamiento en JSON, el registro de clientes y motocicletas y de hacer todas sus validaciones.
+
+**Sebastián Lamus**
+
+(0:54) Hola, profe, soy Sebastián Lamus, trabajé como el developer dos del equipo. (0:59) Me encargué de integrar el menú principal y desarrollar la creación de órdenes de servicio y la consulta por placa. (1:07) Listo, entonces ahora vamos a entrar más en el proyecto.
+
+**Linderman Guerrero**
+
+(1:10) Voy a compartir pantalla y vamos a entender cuál era el problema. (1:14) El problema básicamente era que don Hernan llevaba todo manual en un cuaderno, en hojas, y se le podía mojar, perder o pasar cualquier otra situación. (1:23) Él se apoyaba de su hija Laura, que es la que le ayudaba a recibir a los clientes y registrarlos, pero muchas veces necesitaban buscar la información y no lo podían hacer de manera rápida.
+(1:33) Por eso nosotros decidimos una visión. ¿Cuál era la visión? (1:37) Básicamente lo que buscábamos era un sistema que reuniera la información de clientes, motocicletas y órdenes de servicio para que el taller pudiera consultar el estado de una moto por placa. (1:46) También queríamos que, muy cuidosamente, funcionara sin internet.
+¿Y esto por qué se hacía? (1:51) Si abrimos acá el Product Backlog, nos damos cuenta que, durante la entrevista, don Hernan nos comentó que ellos lo van a trabajar en un computador que no es muy bueno, que la conexión de internet en el taller tampoco es muy buena, (2:04) y que ellos quieren que sea algo fácil, que pueda funcionar sin internet para que no lleguen a perder esa información, que todo se guarde apenas se cierre el programa. (2:13) Ahora bien, nosotros acá definimos, bueno, un objetivo general que era desarrollar esta aplicación en Python con sus respectivos objetivos específicos, (2:21) pero identificamos unas funcionalidades a través de la entrevista. Esto yo me encargué como Product Owner con la entrevista que tuvimos con el señor Hernan.
+(2:29) Identificamos estas grandes funciones que, en que las transmitimos nosotros? en unas épicas. Entonces, para no hacer esto tan largo, bajemos de una vez al Product Backlog. (2:37) Miremos acá.
+Esas funciones que vimos en la entrevista, ¿cuáles fueron? A nivel grande, fueron gestión de clientes y motocicletas, gestión de órdenes de servicios, gestión de cobros y repuestos, historial y reportes (2:47) y gestión de permisos por rol. Todo esto, tras el diálogo con él, lo desglosamos en una serie de funciones más pequeñas, que son las historias de usuario. (2:58) Y pues, cada una dependía de una épica.
+Por ejemplo, la primera épica era de gestión de clientes y de motos, y entre esas salieron dos historias, que son las que están acá abajo, (3:07) registrar clientes y registrar motocicletas. En total, nosotros creamos doce historias de usuario y les dimos una clasificación por prioridad, ya sea alta, media o baja, como se ve acá, (3:19) y le clasificamos unos puntos. Nosotros nos apoyamos en la secuencia de Fibonacci, simplificada obviamente, que esta escala mide en 1, 2, 3, 4, perdón, 1,2,3,5 y 8 para saber y considerar el nivel de esfuerzo, (3:34) complejidad y dependencia de cada historia, que fueron los factores que nosotros definimos para darle ese peso.
+¿Cómo se explica esto mejor? Por lo menos, (3:40) registrar clientes tiene un valor de 2, porque de pronto lleva menos esfuerzo, menos complejidad y depende menos de la épica de la historia que, por decir algo, (3:49) gestionar permisos por rol, que es la historia de usuario 12, porque esta, si lleva más esfuerzo, más complejo, busca que nadie se meta en lo que otro usuario puede hacer. (3:59) Con esto que hicimos nosotros, definimos los sprints. En el sprint 1, utilizamos las primeras cuatro historias de usuario, que van desde registrar clientes, registrar motos, crear órdenes y consultar estado por placa, (4:09) que ya lo vamos a ver, y en el sprint 2, inicialmente, dejamos todas las otras historias de usuario.
+Ahora bien, para nosotros continuar, vamos a revisar un poco como hicimos (4:19) las historias de usuario. Como vimos, definimos a qué épica pertenecían, cómo se iban a llamar y cómo lo hicimos con la estructura base, con el cómo quiero y para. Por lo menos, (4:29) Laura se encarga del registro de los clientes y la escribimos de la siguiente forma.
+Como Laura, quiero registrar los datos personales de los clientes para asociarlos con sus motocicletas y órdenes de servicio. (4:40) Pusimos la prioridad y la estimación y los criterios de aceptación. Estos fueron como un checklist para saber que realmente se estaba cumpliendo.
+Lo mismo con la dos que es con el registro de motos, (4:50) como Laura, quiero registrar las motocicletas de los clientes para identificar cada vehículo y facilitar la gestión de sus servicios. Lo mismo, prioridad, estimación de cuántos puntos leímos (5:00) y para el sprint que estaba previsto. Ahora bien, para todo este sprint planning, vamos a continuar con Daniela.
+
+**Daniela Meza**
+
+(5:10) Bueno, como decía Linderman, tenemos en total para el sprint 1, tenemos 4 historias y de ahí sacamos 8 tareas. Las tareas se repartieron, las primeras 3 las hizo Edward, (5:22) las 4, 5 y 6 las hizo Sebastián, las 7 Linderman y yo hice la octava. Ahí podemos ver el ID, el responsable y el texto de cada tarea.
+También definimos unos acuerdos del equipo (5:34) y aquí en el readme podemos encontrar el daily de cada día. Voy a hacerles un resumen de cada día del daily. En el primer daily, ahí sale cada integrante que fue lo que hizo, (5:48) pero en general identificamos problemas iniciales de configuración, de integración y empezamos a repartir las tareas y a realizarlas.
+En el segundo daily, bueno pues, ahí están las imágenes y la fotografía del daily 1. (6:04) En el segundo daily, en general tuvimos una caída de internet, pero lo pudimos solucionar y seguimos realizando las funcionalidades del proyecto y haciendo validaciones. (6:17) Está ahí lo que cada uno hizo, las observaciones generales y al final tenemos el progreso que se iba haciendo en el tablero y la imagen de la reunión del daily 2. (6:29) Y en el daily 3, revisamos los pendientes, hicimos validaciones, las correcciones y dejamos todo listo para finalizar con el programa y prepararnos para la presentación. (6:43) Entonces ahí está por cada persona un resumen de las observaciones generales y también está la captura de la llamada que tuvimos.
+
+**Edward Gómez**
+
+(6:59) Ahora vamos a mostrar el resultado en la sprint review, entonces porfa Linderman abra el main, ejecútelo y ponga la opción 1. (7:10) Vamos a rellenar con datos ficticios dejando primero el nombre vacío, ahí podemos observar que el sistema nos va a pedir que el campo es obligatorio y rechace el registro. (7:23) Ahora ingresamos los datos completos de cliente prueba, como podemos ver el registro es exitoso y queda guardado en el json. (7:42) Ahora como apareció cliente registrado vamos a continuar con la opción 2 del menú, ponga la cédula de cliente que se registró, una placa en mayúscula que tiene que ser 3 letras, 2 números y una letra.
+(7:59) Y rellenamos la marca, el modelo y el kilometraje. (8:06) Podemos ver que la motocicleta quedó registrada correctamente y se guardó en el json. (8:13) Volvamos a entrar a la opción 2 del menú, ingrese la misma placa pero en minúscula.
+(8:29) Ahí podemos ver que nos dice que la motocicleta ya está registrada porque no importa si se ingresan las letras en mayúscula o en minúscula, el sistema mediante funciones que se crearon lo convierte todo en mayúscula para que no haya errores de placas duplicadas. (8:47) Ahora registra otra placa y registrala correctamente y dejemosla sin prueba para comprobar la consulta después.
+Entonces pues ahora, (9:03) Después de que la cree sin cerrar el programa, le dejo la palabra a Sebastián para que continúe con sus dos pruebas.
+
+**Sebastián Lamus**
+
+(9:15) Continuando con la demostración, voy a presentar la historia de usuario HU03, esto corresponde a la creación de órdenes de servicio. (9:27) Linder puede porfavor, seleccionar la opción 3 e ingresar la placa abc13f. (9:34) Ahora como motivo, puede por favor dar un enter para dejarlo en blanco.
+(9:39) Ahí validamos que no se puede seguir sin un motivo obligatorio. (9:43) Entonces, ahorita ingresemos por favor cambio de aceite. (9:50) Ahora, como podemos ver, quedó satisfactoriamente guardado y podemos ver esto reflejado en el JSON.
+(9:58) Ahora podemos por favor intentar, vamos a comprobar la persistencia de la información. (10:06) Seleccionamos la opción 5. (10:09) Aquí acabamos de cerrar el programa y por favor puede ponerlo nuevamente a correr. (10:15) Ahora si ingreso la opción 4 correspondiente a la consulta de estado, ingresamos la misma placa abc13f.
+(10:25) Podemos comprobar que ahí se encuentra el último registro. (10:31) Adicionalmente cada una de las motocicletas tiene varias órdenes registradas y el sistema solo va a identificar aquella que tiene el mayor identificador. (10:42) Permitiendo que Laura, la hija de Don Hernan consulte la última visita registrada.
+(10:48) Ahora voy a mostrar dos escenarios que identificamos durante las pruebas de aceptación. (10:53) Primero consultamos una placa cualquiera. (10:58) ZZZ99Z, Y Como podemos ver, la motocicleta no está registrada.
+Es decir, no se puede crear ninguna orden, no se puede hacer nada hasta que se registre la motocicleta. (11:17) Y podemos ingresar nuevamente la placa que Edward registró previamente. (11:29) Como podemos ver, ahí aparece el último registro que se hizo de la placa de esa moto.
+(11:37) Haciendo estas dos persistencias podemos resolver y corregimos los casos CP24 y CP09. (11:48) Y le dejo la palabra nuevamente con Linderman.
+
+**Linderman Guerrero**
+
+(11:52) Listo, gracias Sebas.
+(11:55) Entonces vamos a analizar un poco qué fue lo que hicimos. (11:58) Básicamente lo que hicimos fue aceptar las historias de usuario. (12:02) Como bien mencionó Edward, él hizo las pruebas de las dos primeras de la 1 y 2. (12:05) Registro de usuarios y registro de motocicletas.
+(12:09) Sebas la que hizo fue la 3 y 4, que fue crear órdenes y consultar estado por placa. (12:13) Como Product Owner aceptó todas porque se cumplió con la validación de datos, (12:17) con la asociación de datos a clientes y con la vinculación y persistencia de los datos. (12:22) Lo que Sebas mencionaba fue que nosotros realizamos una serie de pruebas, (12:26) que está acá en pruebas.md
+(12:28) Pruebas de 29 en total para cada una de las historias de usuario, (12:32) de las cuales sólo fallamos en dos, en la 19 y en la 24. (12:36) ¿Cuáles eran? (12:37) La 19 era que el sistema solicitaba ingresar manualmente la fecha, (12:41) ya eso lo cambiamos y lo hace automático. (12:43) Y el 24 que el sistema informaba que no existían órdenes para una moto que no estaba registrada.
+(12:47) Entonces ya vemos que el sistema, si hay una moto que no está registrada, (12:51) pues notifica que evidentemente primero hay que registrarla, que no existe pues la moto. (12:57) Y pues como Product Owner ya vuelvo a digo, le doy aceptación a estos casos de usuario. (13:02) Ahora bien, le doy un paso a Daniela con la retrospectiva.
+
+**Daniela Meza**
+
+(13:06) Bueno, en la retrospectiva tenemos cuatro aspectos. (13:09) Queremos continuar documentando los errores con un resultado (13:12) y pues hacer las correcciones y validando pues todo y documentando. (13:19) Queremos comenzar a, que es como algo por mejorar, (13:23) avisar en el grupo antes de integrar cambios en main, (13:26) porque pues cuando hacíamos muchos cambios al mismo tiempo se presentaban errores.
+(13:30) Y eso mismo es la parte de dejar de hacer, que publicar cambios sin avisar el equipo, (13:36) pues para evitar los errores, porque durante el sprint se rechazó un push, (13:40) porque pues la rama presentaba diferentes cambios. (13:44) Y en las métricas tenemos que las cuatro historias que pusimos están aceptadas, (13:49) la velocidad fueron 10 puntos completados y la tasa determinada fue el 100%, (13:53) pues porque se completaron los 10 puntos correspondientes. (13:57) Finalmente vamos a cerrar con el refinamiento y planificación del segundo sprint.
+
+**Linderman Guerrero**
+
+(14:01) ¿Qué es el refinamiento? Básicamente revisamos el sprint y dialogamos nuevamente con don Hernán. (14:06) Él se le olvidó comentarnos algo, eso no pasa nada, nos adaptamos (14:09) y creamos la nueva historia de usuario. ¿Qué era lo que él quería? (14:13) Él quería que cuando la moto estuviera lista se le mostrara el celular del cliente para él llamarlo.
+(14:19) Entonces creamos esto como historia de usuario 13 y le dimos una alta prioridad, (14:22) porque es algo que a él le urge, que se le ocurre y significa que es importante. (14:27) Como nosotros vimos, teníamos las cuatro historias de usuario del sprint 1 bien finalizadas en un 100%. (14:31) Ahora para el siguiente sprint teníamos todo el resto de historias de usuario, (14:35) pero nosotros decidimos solo dejar estas cuatro.
+(14:37) Control de permisos de acceso, asignar mecánicos, actualizar estado de órdenes (14:41) y la nueva, visualizar celular del cliente cuando la moto está lista. (14:46) Inicialmente solo eran 10 puntos propuestos, pero lo dejamos en 11 (14:49) porque esta, a pesar de que solo le dimos el valor de un punto, es muy importante, (14:53) ya que el funcionamiento del negocio lo sabe don Hernán y no vamos a contradecirlo. (14:58) Finalmente, para concluir, podemos ver cómo se trabajó el tablero.
+(15:02) Acá ya no hay nada en progreso porque todo quedó listo. (15:05) Nuevamente vemos acá que ya las historias se pasaron de un lado a otro, (15:08) se finalizaron, como vemos acá, se cumplían los requisitos y se creó la historia de usuario 13 (15:12) con sus criterios de aceptación. (15:15) Y pues finalmente solo queda por decir que el sprint terminó 1 con 4 historias de usuario (15:20) bien desarrolladas y aceptadas.
+(15:22) El sprint 2 lo dejamos nuevamente con 4 historias de usuario aceptadas (15:25) y nos quedan historias de usuario de la HU7 a la 11 en el product backlog (15:29) para otros sprints y poder completar el proyecto de moto rápido. (15:34) Así que esto sería todo, profe. (15:36) Le agradecemos la atención prestada.
