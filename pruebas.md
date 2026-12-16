@@ -108,3 +108,72 @@ Los datos utilizados son ficticios y tienen fines de prueba.
 
 Se requiere corregir ambas incidencias y realizar una
 segunda validación antes de aceptar HU03 y HU04.
+
+### Segunda validación del incremento
+
+**Fecha:** 15 de diciembre de 2026  
+**Responsable:** Linderman Guerrero - Product Owner
+
+Después de integrar las correcciones realizadas por el equipo
+de desarrollo, se ejecutaron nuevamente los 29 casos de prueba
+para verificar la solución de las incidencias y comprobar que
+las demás funcionalidades continuaran funcionando correctamente.
+
+### Verificación de incidencias
+
+| ID | Historia | Resultado obtenido | Estado |
+|---|---|---|---|
+| CP19 | HU03 | La fecha de ingreso se genera automáticamente. | Resuelta |
+| CP24 | HU04 | El sistema informa que la motocicleta no está registrada. | Resuelta |
+
+### Evidencias de las correcciones
+
+#### CP19 - Generación automática de la fecha de ingreso
+
+![CP19](evidencias/cp19funcional.png)
+
+#### CP24 - Consulta de placa inexistente
+
+![CP24](evidencias/cp24funcional.png)
+
+### Resultados por historia de usuario
+
+| Historia | Ejecutadas | Aprobadas | Fallidas |
+|---|---|---|---|
+| HU01 | 6 | 6 | 0 |
+| HU02 | 8 | 8 | 0 |
+| HU03 | 8 | 8 | 0 |
+| HU04 | 7 | 7 | 0 |
+| Total | 29 | 29 | 0 |
+
+### Comparación de resultados
+
+| Indicador | Primera validación | Segunda validación |
+|---|---|---|
+| Pruebas ejecutadas | 29 | 29 |
+| Pruebas aprobadas | 27 | 29 |
+| Pruebas fallidas | 2 | 0 |
+| Pruebas pendientes | 0 | 0 |
+| Porcentaje de aprobación | 93,10 % | 100 % |
+
+### Aceptación final de historias de usuario
+
+| Historia | Estado de aceptación |
+|---|---|
+| HU01 - Registrar clientes | Aceptada |
+| HU02 - Registrar motocicletas | Aceptada |
+| HU03 - Crear órdenes de servicio | Aceptada |
+| HU04 - Consultar estado por placa | Aceptada |
+
+### Conclusión del Product Owner
+
+La segunda validación se realizó de forma automatizada
+sobre el commit `9ee58aa`, simulando la ausencia de
+conexión a internet para los casos correspondientes.
+
+Tras comprobar la resolución de las incidencias y obtener
+29 resultados satisfactorios, se aceptan las cuatro
+historias de usuario comprometidas en el Sprint 1.
+
+El incremento queda preparado para su presentación
+en la Sprint Review.
