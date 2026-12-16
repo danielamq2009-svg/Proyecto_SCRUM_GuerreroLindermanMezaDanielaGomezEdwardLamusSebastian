@@ -194,13 +194,13 @@ Se identificaron inconvenientes técnicos relacionados con la configuración del
 
 **Captura del tablero inicial:**
 
-![Tablero Kanban 1](evidencias/tablero_kanban_1.png)
+![Tablero Kanban 1](evidencias/Evidencias_Daniela/tablero_kanban_1.png)
 
-![Tablero Kanban 2](evidencias/tablero_kanban_2.png)
+![Tablero Kanban 2](evidencias/Evidencias_Daniela/tablero_kanban_2.png)
 
 **Captura del Daily Standup #1:**
 
-![Daily Standup 1](evidencias/05_daily_01.png)
+![Daily Standup 1](evidencias/Evidencias_Daniela/05_daily_01.png)
 
 ## Daily Standup #2
 
@@ -339,11 +339,11 @@ Con estos resultados, el equipo finalizó las actividades previstas para el Spri
 
 **Captura del tablero Kanban**
 
-![Tablero Kanban 3](evidencias/tablero_kanban_3.png)
+![Tablero Kanban 3](evidencias/Evidencias_Daniela/tablero_kanban_3.png)
 
 **Captura del Daily #2:**
 
-![Daily Standup 2](evidencias/05_daily_02.png)
+![Daily Standup 2](evidencias/Evidencias_Daniela/05_daily_02.png)
 
 ---
 
@@ -535,11 +535,11 @@ Las historias HU07 a HU11 siguen en el Product Backlog para futuros sprints. El 
 
 ### Tablero al cierre del Sprint 1
 
-![Tablero final antes del refinamiento, primera vista](evidencias/tableroKanban4_antesrefinar1.jpeg)
-![Tablero final antes del refinamiento, segunda vista](evidencias/tableroKanban4_antesrefinar2.jpeg)
+![Tablero final antes del refinamiento, primera vista](evidencias/Evidencias_Daniela/tableroKanban4_antesrefinar1.jpeg)
+![Tablero final antes del refinamiento, segunda vista](evidencias/Evidencias_Daniela/tableroKanban4_antesrefinar2.jpeg)
 
 ### Tablero refinado y planificación del Sprint 2
 
-![Product Backlog después del refinamiento](evidencias/tableroKanban5_refinado.jpeg)
-![Tarjeta HU13 y criterios de aceptación](evidencias/hu13.jpeg)
-![Historias propuestas para el Sprint 2](evidencias/sprint2.jpeg)
+![Product Backlog después del refinamiento](evidencias/Evidencias_Daniela/tableroKanban5_refinado.jpeg)
+![Tarjeta HU13 y criterios de aceptación](evidencias/Evidencias_Daniela/hu13.jpeg)
+![Historias propuestas para el Sprint 2](evidencias/Evidencias_Daniela/sprint2.jpeg)
